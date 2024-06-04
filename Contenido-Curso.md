@@ -1,0 +1,18 @@
+<details><summary>Introducción a JasperReports</summary>
+ <p>[¿Que es JasperReports?](url)</p>
+ <p>[Componentes de un reporte de JasperReports](url)</p>
+ <p>[Guia de instalación de JasperStudio](url)</p>
+</details>
+<details><summary>Mi primer reporte</summary>
+ <p>[Crear tu primer reporte](url)</p>
+ <p>[Agregando Static Text](url)</p>
+ <p>[Agregando Imagenes](url)</p>
+ <p>[Vista Previa del reporte](url)</p>
+ <p>[Archivo .jasper](url)</p>
+</details>
+<details><summary>Tablas y DataSets</summary>
+ <p>[Generando tu primera tabla](url)</p>
+ <p>[Obtener Fuente de datos (BD)](url)</p>
+ <p>[Obtener Fuente de datos (Json)](url)</p>
+ <p>[Estilos](url)</p>
+</details>
