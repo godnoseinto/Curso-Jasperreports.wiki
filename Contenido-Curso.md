@@ -1,6 +1,6 @@
 <details><summary>Introducción a JasperReports</summary>
  <p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Que-es-JasperReports">¿Que es Jasper Reports?</a></p>
- <p>[Componentes de un reporte de JasperReports](url)</p>
+ <p><a href="#">Componentes de un reporte de JasperReports</a></p>
  <p>[Guia de instalación de JasperStudio](url)</p>
 </details>
 <details><summary>Mi primer reporte</summary>
