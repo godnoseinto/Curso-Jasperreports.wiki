@@ -4,15 +4,15 @@
  <p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#como-instalar-jasper-studio">Como Instalar Jasper Studio</a></p>
 </details>
 <details><summary>Mi primer reporte</summary>
- <p>[Crear tu primer reporte](url)</p>
- <p>[Agregando Static Text](url)</p>
- <p>[Agregando Imagenes](url)</p>
- <p>[Vista Previa del reporte](url)</p>
- <p>[Archivo .jasper](url)</p>
+ <p><a href="#">Crear tu primer reporte</a></p> 
+ <p><a href="#">Agregando Static text</a></p> 
+ <p><a href="#">Agregando Imagenes</a></p>
+ <p><a href="#">Vista Previa del reporte</a></p>
+ <p><a href="#">Archivo .jasper</a></p>
 </details>
 <details><summary>Tablas y DataSets</summary>
- <p>[Generando tu primera tabla](url)</p>
- <p>[Obtener Fuente de datos (BD)](url)</p>
- <p>[Obtener Fuente de datos (Json)](url)</p>
- <p>[Estilos](url)</p>
+ <p><a href="#">Generando tu primera tabla</a></p>
+ <p><a href="#">Obtener Fuente de datos (BD)</a></p>
+ <p><a href="#">Obtener Fuente de datos (Json)</a></p>
+ <p><a href="#">Estilos</a></p>
 </details>
