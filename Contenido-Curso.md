@@ -51,9 +51,28 @@
    </li>
   </ul>
 </details>
-<details><summary>Tablas y DataSets</summary>
- <p><a href="#">Generando tu primera tabla</a></p>
- <p><a href="#">Obtener Fuente de datos (BD)</a></p>
- <p><a href="#">Obtener Fuente de datos (Json)</a></p>
- <p><a href="#">Estilos</a></p>
+<details>
+ <summary>Tablas y DataSets</summary>
+ <ul>
+  <li>
+   <p>
+    <a href="#">Generando tu primera tabla</a>
+   </p>
+  </li>
+  <li>
+   <p>
+    <a href="#">Obtener Fuente de datos (BD)</a>
+   </p>
+  </li>
+  <li>
+   <p>
+    <a href="#">Obtener Fuente de datos (Json)</a>
+   </p>
+  </li>
+  <li>
+    <p>
+     <a href="#">Estilos</a>
+    </p>
+  </li>
+ </ul>
 </details>
