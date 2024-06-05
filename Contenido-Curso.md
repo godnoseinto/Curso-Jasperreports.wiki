@@ -1,7 +1,15 @@
 <details><summary>Introducción a JasperReports</summary>
- <p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#que-es-jasperreports">¿Que es Jasper Reports?</a></p>
- <p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#componentes-de-un-reporte">Componentes de un reporte</a></p>
- <p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#como-instalar-jasper-studio">Como Instalar Jasper Studio</a></p>
+<ul> 
+ <li><p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#que-es-jasperreports">¿Que es Jasper Reports? 
+      </a></p>
+ </li>
+ <li><p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#componentes-de-un-reporte">Componentes de un 
+     reporte</a></p>
+ </li>
+ <li><p><a href="https://github.com/godnoseinto/Curso-Jasperreports/wiki/Introducci%C3%B3n-a-JasperReports#como-instalar-jasper-studio">Como Instalar 
+     Jasper Studio</a></p>
+ </li>
+</ul
 </details>
 <details><summary>Mi primer reporte</summary>
  <p><a href="#">Crear tu primer reporte</a></p> 
